@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Zaira Rahman</h1>
-<h3 align="center">Aspiring Data & Business Analyst from Delhi</h3>
+<h3 align="center">Aspiring Data & Business Analyst</h3>
 
 ## About me
 - 🎓 BTech CSE, Jamia Hamdard | BS Data Science, IIT Madras
@@ -14,10 +14,6 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
 
-## Projects
-- **Rail Sehyog**: AI-based railway block planning and maintenance optimisation (SIH 2026)
-- **Trekking Management App**: Flask web app
-- **Examination Management Portal**: Flask and SQLite, with admin, examiner and student roles
 
 ## GitHub stats
 ![Stats](https://github-readme-stats.vercel.app/api?username=ZairaRahman24&show_icons=true)
