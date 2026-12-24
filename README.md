@@ -4,7 +4,6 @@
 ## About me
 - 🎓 BTech CSE, Jamia Hamdard | BS Data Science, IIT Madras
 - 📊 Interested in data and business analytics
-- 👥 Core Team Member, Google Developer Group (JHU)
 
 ## Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
